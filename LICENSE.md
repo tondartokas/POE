@@ -1,6 +1,6 @@
 # PoE Injector Limited Commercial License, Version 1.0
 
-Copyright (c) 2015-2026 [FULL NAME] and Amir Ahmadzadeh. All rights reserved except as granted below.
+Copyright (c) 2015-2026 Hadi Tadayyon and Amir Ahmadzadeh. All rights reserved except as granted below.
 
 <div dir="rtl">
 
